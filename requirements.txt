@@ -1,0 +1,8 @@
+# Core dependencies for DynamoDB Real-time Streams Demo
+streamlit>=1.28.0
+boto3>=1.34.0
+botocore>=1.34.0
+
+# Optional: For enhanced features
+pandas>=2.0.0
+numpy>=1.24.0
